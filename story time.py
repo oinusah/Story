@@ -60,4 +60,3 @@ while attempts > 0:
     else:
         attempts -= 1
         print("Sorry, that's not the secret number. You have " + str(attempts) + " attempts left.")
-    
