@@ -42,7 +42,7 @@ else:
     print("You are too young to be a pirate, but you can still enjoy the story!")
 Gold= input("How many gold coins do you want to add to your inventory? ")
 Sliver= input("How many silver coins do you want to add to your inventory? ")
-Total= Gold + Sliver
+Total= int(Gold) + int(Sliver)
 differnce= int(Gold) - int(Sliver)
 product= int(Gold) * int(Sliver)
 divison= int(Gold) / int(Sliver)
